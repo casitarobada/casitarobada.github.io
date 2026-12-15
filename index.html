@@ -510,13 +510,13 @@ footer .brand{color:var(--white);font-size:16px}footer .brand img{width:28px}
   <div class="halo ring" style="width:480px;height:480px;right:-140px;top:-60px"></div>
   <div class="wrap">
     <div class="head">
-      <div><span class="kick">en stories</span><h2 class="wide">Lo que pasa en la cuenta</h2></div>
+      <div><span class="kick">en la cuenta</span><h2 class="wide">Lo que pasa en la cuenta</h2></div>
       <div class="arrows">
         <button type="button" id="prev" aria-label="Anterior">←</button>
         <button type="button" id="next" aria-label="Siguiente">→</button>
       </div>
     </div>
-    <div class="reel" id="reel" tabindex="0" aria-label="Stories de Casita Robada"></div>
+    <div class="reel" id="reel" tabindex="0" aria-label="Reels y stories de Casita Robada"></div>
   </div>
 </section>
 
@@ -584,9 +584,9 @@ const TECITO = {
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches){t=setInterval(nx,4500);
     document.querySelectorAll('.cyc').forEach((c,ci)=>{const ims=c.querySelectorAll('img');let j=0;setTimeout(()=>setInterval(()=>{ims[j].classList.remove('on');j=(j+1)%ims.length;ims[j].classList.add('on')},3200),ci*1600)});}
 
-  const stories=[['s1','Rifa: los premios'],['s2','¡Ayudanos a financiar nuestra tesis!'],['s5','Sin mate no vengas'],['s13','Ganadores de la rifa'],['s14','Detrás del guion'],['s4',"c'est fini!"],['s15','La casita']];
+  const stories=[['r-rodaje-falopa','Reel · Pov: te invitan a un rodaje','https://www.instagram.com/casitarobadaprod/reel/DgyXUFeRe-W/'],['r-te-responde-mal','Reel · Cuando el director te responde mal','https://www.instagram.com/casitarobadaprod/reel/DgyCiouRSkq/'],['r-guion-tangible','Reel · Un sueño ver el guion tangible','https://www.instagram.com/casitarobadaprod/reel/Dgqjo_BvOLh/'],['r-el-mate','Reel · El tipo que no suelta el mate','https://www.instagram.com/casitarobadaprod/reel/DgnaVQAtpuo/'],['s2','¡Ayudanos a financiar nuestra tesis!'],['s14','Detrás del guion'],['s5','Sin mate no vengas'],['s15','La casita']];
   const reel=document.getElementById('reel');
-  reel.innerHTML=stories.map(([s,c])=>`<figure><img src="img/${s}.jpg" alt="Story: ${c}" ><figcaption>${c}</figcaption></figure>`).join('');
+  reel.innerHTML=stories.map(([s,c,h])=>{const f=`<img src="img/${s}.jpg" alt="${c}" loading="lazy"><figcaption>${c}</figcaption>`;return `<figure>${h?`<a href="${h}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit">${f}</a>`:f}</figure>`}).join('');
   const step=()=>{const fg=reel.querySelector('figure');return fg?fg.getBoundingClientRect().width+18:260};
   document.getElementById('prev').onclick=()=>reel.scrollBy({left:-step(),behavior:'smooth'});
   document.getElementById('next').onclick=()=>reel.scrollBy({left:step(),behavior:'smooth'});
