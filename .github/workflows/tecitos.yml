@@ -1,0 +1,24 @@
+name: Actualizar tecitos
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/tecitos.yml", ".github/scripts/tecitos.py"]
+permissions:
+  contents: write
+concurrency: tecitos
+jobs:
+  tecitos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/tecitos.py /tmp/tecitos.json
+      - name: Guardar en la rama datos si cambio
+        run: |
+          git config user.name "tecitos-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch origin datos; then git checkout -B datos FETCH_HEAD; else git checkout --orphan datos && git rm -rfq .; fi
+          cp /tmp/tecitos.json tecitos.json
+          git add tecitos.json
+          git diff --cached --quiet || { git commit -m "Tecitos al dia"; git push origin datos; }

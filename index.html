@@ -553,11 +553,12 @@ const INTEGRANTES = [
 // Cuentas claras: actualizar a mano con los datos de Tecito.
 const TECITO = {
   presupuesto: 20000000,
-  recaudado: 1000000,      // pesos juntados (actualizar a mano)
-  donantes: [              // [nombre, monto] (monto opcional)
+  tecitos: 81, compras: 12, precio: 1000,   // respaldo: se actualiza solo cada hora con lo que muestra Tecito
+  donantes: [              // donaciones por fuera de Tecito, a mano: [nombre, monto] (monto opcional)
     ['Donación desde Bahía Blanca', 1000000]
   ],
-  actualizado: '06/12/2026',
+  actualizado: '31/12/2026',
+  datos: 'https://raw.githubusercontent.com/casitarobada/casitarobada.github.io/datos/tecitos.json',
   link: 'https://tecito.app/casitarobadaprod'
 };
 /* ======================================== */
@@ -566,16 +567,21 @@ const TECITO = {
   crew.innerHTML=INTEGRANTES.map(([n,r,f],i)=>`<div class="member">${f?`<img class="av" src="img/equipo/${f}.jpg" alt="${n}">`:`<img class="av" src="img/logo.png" alt="" style="object-fit:contain;background:var(--light)">`}<div><small>integrante ${String(i+1).padStart(2,'0')} de la casita</small><b>${n}</b><span>${r}</span></div></div>`).join('');
 
   const fmt=v=>'$'+Math.round(v).toLocaleString('es-AR');
-  const n=TECITO.donantes.length, pct=Math.min(100,TECITO.recaudado/TECITO.presupuesto*100);
+  const pintar=()=>{
+  const recaudado=TECITO.donantes.reduce((s,[,m])=>s+(m||0),0)+TECITO.tecitos*TECITO.precio;
+  const n=TECITO.donantes.length+TECITO.compras, pct=Math.min(100,recaudado/TECITO.presupuesto*100);
   document.getElementById('m-meta').textContent=fmt(TECITO.presupuesto);
-  document.getElementById('m-rec').textContent=fmt(TECITO.recaudado);
+  document.getElementById('m-rec').textContent=fmt(recaudado);
   document.getElementById('m-don').textContent=n;
   const bar=document.getElementById('m-bar');bar.setAttribute('aria-valuenow',pct.toFixed(1));
   requestAnimationFrame(()=>{bar.firstElementChild.style.width=pct+'%'});
   document.getElementById('m-pct').textContent=(pct<1&&pct>0?pct.toFixed(1):Math.round(pct))+'% del presupuesto';
   document.getElementById('m-link').href=TECITO.link;
-  document.getElementById('m-list').innerHTML=n?TECITO.donantes.map(([d,m])=>`<li><span>${d}</span>${m?`<em>${fmt(m)}</em>`:''}</li>`).join(''):'<li class="empty">Todavía no cargamos donaciones. Sé el primer nombre de la lista.</li>';
+  document.getElementById('m-list').innerHTML=[...TECITO.donantes,[TECITO.tecitos+' tecitos en '+TECITO.compras+' compras',TECITO.tecitos*TECITO.precio]].map(([d,m])=>`<li><span>${d}</span>${m?`<em>${fmt(m)}</em>`:''}</li>`).join('');
   document.getElementById('m-upd').textContent=TECITO.actualizado?'Actualizado el '+TECITO.actualizado:'';
+  };
+  pintar();
+  fetch(TECITO.datos,{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(d.tecitos>0&&d.compras>0&&d.precio>0){Object.assign(TECITO,{tecitos:d.tecitos,compras:d.compras,precio:d.precio,actualizado:d.actualizado});pintar()}}).catch(()=>{});
 
   const f=document.getElementById('show'),im=f.querySelectorAll('img'),dots=f.querySelector('.dots');let i=0,t;
   const go=k=>{im[i].classList.remove('on');dots.children[i].classList.remove('on');i=k;im[i].classList.add('on');dots.children[i].classList.add('on')};
