@@ -1,0 +1,58 @@
+{
+ "tecitos": 81,
+ "compras": 12,
+ "precio": 1,
+ "ultimas": [
+  {
+   "fecha": "2026-12-30",
+   "tecitos": 15,
+   "nombre": ""
+  },
+  {
+   "fecha": "2026-12-16",
+   "tecitos": 10,
+   "nombre": ""
+  },
+  {
+   "fecha": "2026-12-16",
+   "tecitos": 5,
+   "nombre": ""
+  },
+  {
+   "fecha": "2026-12-16",
+   "tecitos": 5,
+   "nombre": ""
+  },
+  {
+   "fecha": "2026-12-15",
+   "tecitos": 10,
+   "nombre": ""
+  },
+  {
+   "fecha": "2026-12-08",
+   "tecitos": 5,
+   "nombre": ""
+  },
+  {
+   "fecha": "2026-12-06",
+   "tecitos": 10,
+   "nombre": ""
+  },
+  {
+   "fecha": "2026-12-06",
+   "tecitos": 1,
+   "nombre": ""
+  },
+  {
+   "fecha": "2026-09-02",
+   "tecitos": 5,
+   "nombre": ""
+  },
+  {
+   "fecha": "2026-09-02",
+   "tecitos": 5,
+   "nombre": ""
+  }
+ ],
+ "actualizado": "31/12/2026"
+}
