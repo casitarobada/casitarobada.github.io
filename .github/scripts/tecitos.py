@@ -15,7 +15,6 @@ def leer(ruta):
                 raise
             time.sleep(5)
 
-precio = int(leer(f"currency/{PAGINA}")["coffee_price"])
 compras, p = {}, 1
 while p <= 200:
     d = leer(f"user/recents/paginator?pln={PAGINA}&p={p}")
@@ -28,7 +27,7 @@ if not compras:
     sys.exit("Tecito no devolvio compras: no piso el dato anterior")
 lista = sorted(compras.values(), reverse=True)
 ahora = datetime.now(timezone(timedelta(hours=-3)))
-json.dump({"tecitos": sum(c[1] for c in lista), "compras": len(lista), "precio": precio,
+json.dump({"tecitos": sum(c[1] for c in lista), "compras": len(lista), 
            "ultimas": [{"fecha": f, "tecitos": n, "nombre": q} for f, n, q in lista[:10]],
            "actualizado": ahora.strftime("%d/%m/%Y")},
           open(sys.argv[1], "w"), ensure_ascii=False, indent=1)

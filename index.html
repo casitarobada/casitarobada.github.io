@@ -553,7 +553,8 @@ const INTEGRANTES = [
 // Cuentas claras: actualizar a mano con los datos de Tecito.
 const TECITO = {
   presupuesto: 20000000,
-  tecitos: 81, compras: 12, precio: 1000,   // respaldo: se actualiza solo cada hora con lo que muestra Tecito
+  tecitos: 81, compras: 12,    // respaldo: se actualiza solo cada hora con lo que muestra Tecito
+  precio: 1000,            // valor de un tecito en pesos: si lo cambian en Tecito, cambiarlo tambien aca
   donantes: [              // donaciones por fuera de Tecito, a mano: [nombre, monto] (monto opcional)
     ['Donación desde Bahía Blanca', 1000000]
   ],
@@ -581,7 +582,7 @@ const TECITO = {
   document.getElementById('m-upd').textContent=TECITO.actualizado?'Actualizado el '+TECITO.actualizado:'';
   };
   pintar();
-  fetch(TECITO.datos,{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(d.tecitos>0&&d.compras>0&&d.precio>0){Object.assign(TECITO,{tecitos:d.tecitos,compras:d.compras,precio:d.precio,actualizado:d.actualizado});pintar()}}).catch(()=>{});
+  fetch(TECITO.datos,{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(d.tecitos>0&&d.compras>0){Object.assign(TECITO,{tecitos:d.tecitos,compras:d.compras,actualizado:d.actualizado});pintar()}}).catch(()=>{});
 
   const f=document.getElementById('show'),im=f.querySelectorAll('img'),dots=f.querySelector('.dots');let i=0,t;
   const go=k=>{im[i].classList.remove('on');dots.children[i].classList.remove('on');i=k;im[i].classList.add('on');dots.children[i].classList.add('on')};
