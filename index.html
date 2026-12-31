@@ -6,7 +6,7 @@
 <title>Casita Robada</title>
 <meta name="claude:search" content="Sitio de una productora de cine estudiantil de FADU con sus integrantes, el diario de rodaje de su tesis y las cuentas de lo recaudado. Bandas coral y gris claro con tipografía ancha, fotos de detrás de escena y un tablero de jornadas filmadas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter+Tight:wght@400;500;600;700&family=Reenie+Beanie&family=VT323&display=swap" rel="stylesheet">
 <style>
 /* Misma línea que los flyers de La Casita 2.0: coral + gris claro, Archivo ancho 900 + Inter Tight,
    halos celestes, estrellas y cajitas negras torcidas. */
@@ -129,7 +129,7 @@ nav ul a:hover{text-decoration:underline;text-underline-offset:5px}
 .diario{margin-top:64px}
 .diario h3{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:clamp(28px,4vw,44px);color:var(--ink);margin:0 0 10px;letter-spacing:-.02em}
 .dias{list-style:none;margin:0;padding:0}
-.dias>li{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:6px 24px;align-items:baseline;border-top:3px solid var(--ink);padding:18px 0;color:var(--ink)}
+.dias>li{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:6px 24px;align-items:baseline;border-top:3px solid var(--ink);padding:18px 0;color:var(--ink)}
 .dias .dn{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:40px;line-height:1}
 .dias .dl{font-weight:700;font-size:22px}
 .dias .dd{font-weight:500;font-size:18px}
@@ -224,6 +224,46 @@ footer .brand{color:var(--white);font-size:16px}footer .brand img{width:28px}
 }
 @media(max-width:640px){nav ul{display:none}nav .pill{margin-left:auto;min-height:44px;padding:8px 18px}.ticket,.clap{transform:none}}
 @media(prefers-reduced-motion:reduce){.ticker div{animation:none}html{scroll-behavior:auto}.show img{transition:none}}
+
+/* ===== Línea fina (dic 2026): Inter Tight en vez de Archivo ancha, tarjetas redondeadas y detalles analógicos ===== */
+.wide,.brand,.member b,.card .n,.card h3,.peli .ttl,.diario h3,.dias .dn,.clap .big,.stat b,.donors h3,.brand-card h3,.lineup,.price b,.winners b,.jornadas li{font-family:"Inter Tight",system-ui,sans-serif!important;font-stretch:100%!important;font-weight:500!important;text-transform:none!important;letter-spacing:-.045em!important}
+.wide{line-height:.98}.brand{font-weight:600!important;letter-spacing:-.03em!important}
+h2{font-size:clamp(42px,6.2vw,88px)}
+.member b,.card h3,.brand-card h3,.donors h3{font-weight:600!important}
+.tag{background:none;color:inherit;padding:0;font-family:"Reenie Beanie",cursive;font-weight:400;font-size:1.18em;letter-spacing:-.01em;line-height:.7;transform:rotate(-3deg);transform-origin:left center}
+.coral .tag{color:#fff}.light .tag{color:var(--ink)}.hero h1 .tag{font-size:.9em}
+.halo,.star{display:none}
+.kick{font-weight:500;font-size:clamp(17px,1.5vw,20px)}.coral .kick{color:var(--ink)}
+.pill{font-weight:600}
+.ticker{transform:none;margin:0;padding:14px 0;background:#1c1a19}.ticker div{font-family:VT323,monospace;font-weight:400;text-transform:none;letter-spacing:.04em;color:#FF9A3C;font-size:28px}.ticker i{color:#FF9A3C;font-size:.6em}
+.show{border:0;border-radius:44px;transform:none;box-shadow:0 30px 70px rgba(58,58,58,.28)}.show figcaption{font-family:"Inter Tight",system-ui,sans-serif;font-stretch:100%;font-weight:500;letter-spacing:-.02em;text-transform:none;background:rgba(28,26,25,.72);border-radius:999px;left:18px;bottom:18px;font-size:16px}
+.member,.card,.brand-card,.donors,.ticket,.clap{border-radius:36px;transform:none}.pav{transform:none;border-radius:30px}
+.jornadas{grid-template-columns:repeat(11,minmax(0,1fr));gap:8px}.jornadas li{border-width:1.5px}.dias>li{border-top-width:1px}.dias .st{border:0;border-radius:999px;font-weight:600;letter-spacing:0;text-transform:none;font-size:15px;padding:7px 16px}
+.stat{border-top-width:1px}.bar{border-width:1.5px;height:22px}.clap .stripe{height:18px;border-radius:9px;opacity:.9}
+.fotos figure{padding:0;background:none;box-shadow:0 18px 40px rgba(58,20,14,.24);border-radius:28px;overflow:hidden;position:relative}
+.fotos figure:nth-child(n){transform:none}.fotos figure::after{content:attr(data-f);position:absolute;right:16px;bottom:10px;font:400 24px/1 VT323,monospace;color:#FF9A3C;text-shadow:0 0 10px rgba(255,110,20,.8),0 1px 2px rgba(0,0,0,.5)}
+.dias .dd{font-weight:500}.intro-tag .wide{font-size:clamp(48px,9vw,130px)}
+.contactos{background:#141211;padding:14px 0;overflow-x:auto;scrollbar-width:none}.contactos div{display:flex;gap:12px;width:max-content;padding:34px 12px;background:repeating-linear-gradient(90deg,transparent 0 12px,#EFEDEA 12px 30px,transparent 30px 42px) 0 0/auto 18px repeat-x,repeating-linear-gradient(90deg,transparent 0 12px,#EFEDEA 12px 30px,transparent 30px 42px) 0 100%/auto 18px repeat-x}.contactos img{height:clamp(200px,28vw,340px);width:auto;display:block}
+.cred-fotos{font-size:16px;margin:14px 0 0}
+.pases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px;margin-top:20px}.pases.dos{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pase{position:relative;padding-top:128px;transform-origin:50% -40px;transform:rotate(calc((var(--i) - 1.5)*1.1deg))}
+.cinta{position:absolute;left:50%;top:0;width:84px;height:96px;margin-left:-42px;background:linear-gradient(var(--coral),var(--coral));clip-path:polygon(0 0,24% 0,50% 80%,76% 0,100% 0,60% 100%,40% 100%)}
+.gancho{position:absolute;left:50%;top:92px;width:30px;height:52px;margin-left:-15px;z-index:2;background:linear-gradient(#f3f3f5,#bdbdc2) 0 0/100% 18px no-repeat;border-radius:5px}.gancho::after{content:"";position:absolute;left:7px;top:18px;width:16px;height:32px;box-sizing:border-box;border:4px solid #b4b4ba;border-radius:9px}
+.tarj{position:relative;background:#fff;border-radius:30px;padding:34px 12px 20px;box-shadow:0 26px 50px rgba(58,30,24,.18),0 2px 6px rgba(58,30,24,.1)}
+.tarj::before{content:"";position:absolute;left:50%;top:13px;width:52px;height:11px;margin-left:-26px;border-radius:6px;background:#dcd8d5}
+.tarj img{display:block;width:100%;aspect-ratio:43/50;object-fit:cover;object-position:50% 30%;border-radius:20px}
+.tarj i{position:absolute;left:26px;top:46px;font:400 24px/1 VT323,monospace;color:#FF9A3C;text-shadow:0 0 3px rgba(40,15,0,.9),0 0 12px rgba(255,110,20,.8)}
+.tarj{color:var(--ink)}.coral .cinta{background:var(--ink)}
+.tarj b{display:block;font-weight:500;font-size:clamp(25px,2.7vw,38px);letter-spacing:-.045em;line-height:1;margin:16px 8px 0}.tarj span{display:block;font:400 27px/1 "Reenie Beanie",cursive;color:#C93F3F;margin:9px 8px 0}
+.pase.arriba{opacity:0;transform:translateY(-130px) rotate(-10deg)}.pase.cae{animation:cae 1.5s cubic-bezier(.3,1.3,.5,1) both;animation-delay:calc(var(--i)*110ms)}
+@keyframes cae{0%{opacity:0;transform:translateY(-160px) rotate(-11deg)}35%{opacity:1;transform:translateY(0) rotate(7deg)}60%{transform:rotate(-4deg)}80%{transform:rotate(2deg)}100%{opacity:1;transform:rotate(calc((var(--i) - 1.5)*1.1deg))}}
+.reparto{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.lista{list-style:none;margin:0;padding:0}.lista li{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:15px 0;border-top:1px solid rgba(58,58,58,.2);flex-wrap:wrap}.lista b{font-weight:500;font-size:clamp(21px,2vw,28px);letter-spacing:-.035em}.lista span{font-size:17px;color:#5f5957}
+.lista.ancha{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,5vw,72px);margin-top:30px}
+.sponsors{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:20px;align-items:center;background:#fff;color:var(--ink);border-radius:36px;padding:28px 34px;margin:26px 0}.sponsors p{margin:0;font-size:22px;letter-spacing:-.03em;line-height:1.2}.sponsors p b{display:block;font-weight:600}.sponsors a{display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;font-weight:600;text-align:center}.sponsors img{width:clamp(84px,10vw,124px);height:auto;border-radius:50%;box-shadow:0 0 0 1px rgba(58,58,58,.1)}
+@media(max-width:900px){.jornadas{grid-template-columns:repeat(6,minmax(0,1fr))}.pases{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}.reparto,.lista.ancha{grid-template-columns:minmax(0,1fr)}.sponsors{grid-template-columns:repeat(3,minmax(0,1fr));padding:24px 16px}.sponsors p{grid-column:1/-1;text-align:center}}
+@media(max-width:640px){.tarj{border-radius:24px;padding:30px 9px 16px}.tarj span{font-size:23px}.tarj i{left:20px;top:40px;font-size:20px}}
+@media(max-width:640px){.fotos figure{padding:0;border-radius:18px}.fotos figure::after{font-size:17px;right:9px;bottom:6px}.show{border-radius:28px}}
 </style>
 </head>
 <body id="top">
@@ -245,14 +285,14 @@ footer .brand{color:var(--white);font-size:16px}footer .brand img{width:28px}
 
 <section class="intro" aria-label="Detrás de escena de Casita Robada">
   <div class="slides" id="slides">
-    <img src="img/rodaje/j3-camara-actriz.jpg" alt="Rodaje de la tesis: la cámara frente a la actriz en el living" class="on" style="object-position:35% 55%">
-    <img src="img/rodaje/j3-set-sonido.jpg" alt="El equipo de sonido con el boom en el set" style="object-position:50% 40%">
-    <img src="img/rodaje/j3-living.jpg" alt="El living de la casa armado para filmar" style="object-position:50% 60%">
-    <img src="img/rodaje/j3-retrato.jpg" alt="Una de las actrices en el set" style="object-position:50% 45%">
-    <img src="img/rodaje/j3-equipo.jpg" alt="Parte del equipo en el living de la casa" style="object-position:50% 45%">
-    <img src="img/rodaje/j3-ventana.jpg" alt="El set visto a través de una ventana" style="object-position:40% 55%">
+    <img src="img/rodaje/j6-puerta.jpg" alt="Aurelia mira la calle desde la puerta de la casa" class="on" style="object-position:60% 45%">
+    <img src="img/rodaje/j7-lampara.jpg" alt="Aurelia a la mesa con luz de atardecer" style="object-position:50% 32%">
+    <img src="img/rodaje/j6-cajas.jpg" alt="Aurelia entre cajas de mudanza" style="object-position:60% 45%">
+    <img src="img/rodaje/j6-cocina.jpg" alt="Lucía y Aurelia en la cocina" style="object-position:60% 40%">
+    <img src="img/rodaje/j4-handycam.jpg" alt="Lucía filma con una handycam" style="object-position:50% 45%">
+    <img src="img/rodaje/j6-soga.jpg" alt="Aurelia cuelga la ropa" style="object-position:35% 35%">
   </div>
-  <div class="intro-tag"><span class="kick">Cola de pescado · tesis en rodaje</span><p class="wide">Jornada 6 <span class="tag">filmada</span></p></div>
+  <div class="intro-tag"><span class="kick">Cola de pescado · diario de rodaje</span><p class="wide">10/11 <span class="tag">nos falta una sola</span></p></div>
   <div class="intro-bar">
     <a class="pill white" href="#tesis">Diario de rodaje</a>
     <a class="pill ink" href="https://tecito.app/casitarobadaprod" target="_blank" rel="noopener">Doná un tecito</a>
@@ -268,9 +308,9 @@ footer .brand{color:var(--white);font-size:16px}footer .brand img{width:28px}
     <div>
       <span class="kick">productora de facultad · UBA FADU</span>
       <h1 class="wide">Casita<br><span class="tag">Robada</span></h1>
-      <p class="lede">Somos ocho estudiantes de Diseño de Imagen y Sonido que armaron su propia casa para filmar. Ahora estamos rodando nuestra tesis.</p>
+      <p class="lede">Somos ocho estudiantes de Diseño de Imagen y Sonido que armaron su propia casa para filmar. Estamos a una sola jornada de terminar el rodaje de nuestra tesis.</p>
       <div class="ctas">
-        <a class="pill white" href="#tesis">Seguí el rodaje</a>
+        <a class="pill white" href="#tesis">Mirá el rodaje</a>
         <a class="pill ink" href="#integrantes">Conocé la casa</a>
       </div>
     </div>
@@ -282,8 +322,8 @@ footer .brand{color:var(--white);font-size:16px}footer .brand img{width:28px}
 </header>
 
 <div class="ticker" aria-hidden="true"><div>
-  <span>Cola de pescado</span><span><i>★</i></span><span>6 de 10 jornadas</span><span><i>★</i></span><span>Tesis en rodaje</span><span><i>★</i></span><span>Sin mate no vengas</span><span><i>★</i></span>
-  <span>Cola de pescado</span><span><i>★</i></span><span>6 de 10 jornadas</span><span><i>★</i></span><span>Tesis en rodaje</span><span><i>★</i></span><span>Sin mate no vengas</span><span><i>★</i></span>
+  <span>Cola de pescado</span><span><i>★</i></span><span>10 de 11 jornadas</span><span><i>★</i></span><span>Nos falta una</span><span><i>★</i></span><span>Sin mate no vengas</span><span><i>★</i></span>
+  <span>Cola de pescado</span><span><i>★</i></span><span>10 de 11 jornadas</span><span><i>★</i></span><span>Nos falta una</span><span><i>★</i></span><span>Sin mate no vengas</span><span><i>★</i></span>
 </div></div>
 
 <section class="band light" id="nosotros">
@@ -326,7 +366,21 @@ footer .brand{color:var(--white);font-size:16px}footer .brand img{width:28px}
       <figcaption>Casita Robada · FADU</figcaption>
       <div class="dots" aria-hidden="true"></div>
     </figure>
-    <div class="crew" id="crew"></div>
+    <div class="pases" id="crew"></div>
+  </div>
+</section>
+
+<div class="contactos" aria-label="Tira de contactos del rodaje" role="img"><div><img src="img/rodaje/j6-soga.jpg" alt="" loading="lazy"><img src="img/rodaje/j4-cuadros.jpg" alt="" loading="lazy"><img src="img/rodaje/j6-perfil.jpg" alt="" loading="lazy"><img src="img/rodaje/j6-cocina.jpg" alt="" loading="lazy"><img src="img/rodaje/j5-velas.jpg" alt="" loading="lazy"><img src="img/rodaje/j6-puerta.jpg" alt="" loading="lazy"><img src="img/rodaje/j6-canasto.jpg" alt="" loading="lazy"><img src="img/rodaje/j7-sombra.jpg" alt="" loading="lazy"><img src="img/rodaje/j6-cajas.jpg" alt="" loading="lazy"><img src="img/rodaje/j4-foco.jpg" alt="" loading="lazy"><img src="img/rodaje/j7-lampara.jpg" alt="" loading="lazy"></div></div>
+
+<section class="band light" id="banda">
+  <div class="wrap">
+    <span class="kick">frente a cámara</span>
+    <h2 class="wide">El <span class="tag">elenco</span></h2>
+    <div class="reparto"><div class="pases dos" id="elenco"></div><ul class="lista" id="elenco-l"></ul></div>
+    <span class="kick" style="margin-top:clamp(60px,8vw,110px)">no viven en la casa, pero casi</span>
+    <h2 class="wide">La casa <span class="tag">extendida</span></h2>
+    <p class="lead">Gente que no cursa con nosotros y vino igual a poner el cuerpo en el rodaje. Sin ellos no había peli.</p>
+    <ul class="lista ancha" id="amigos"></ul>
   </div>
 </section>
 
@@ -335,7 +389,7 @@ footer .brand{color:var(--white);font-size:16px}footer .brand img{width:28px}
     <span class="kick">qué hacemos</span>
     <h2 class="wide">Del guion al último corte</h2>
     <div class="grid3">
-      <article class="card"><span class="n">01</span><h3>Cortos y tesis</h3><p>Escribimos, producimos y filmamos nuestros propios cortos. Hoy estamos a full con la tesis, el proyecto más grande que encaramos como grupo.</p></article>
+      <article class="card"><span class="n">01</span><h3>Cortos y tesis</h3><p>Escribimos, producimos y filmamos nuestros propios cortos. Estamos filmando la tesis, el proyecto más grande que encaramos como grupo.</p></article>
       <article class="card"><span class="n">02</span><h3>Rodajes</h3><p>Armamos equipo para rodajes de cursada y proyectos independientes: dirección, producción, arte, foto y sonido.</p></article>
       <article class="card"><span class="n">03</span><h3>Contenido</h3><p>Reels, stories y carruseles sobre estudiar y hacer cine en Argentina, contados desde adentro.</p></article>
     </div>
@@ -347,21 +401,21 @@ footer .brand{color:var(--white);font-size:16px}footer .brand img{width:28px}
   <div class="wrap two" style="align-items:start">
     <div>
       <span class="kick">la tesis</span>
-      <h2 class="wide">Estamos <span class="tag">filmando</span></h2>
+      <h2 class="wide">Nos falta <span class="tag">una sola</span></h2>
       <div class="pav"><img src="img/szmukler.png" alt="Cátedra Szmukler · Proyecto Audiovisual"><span>Proyecto final de PAV 4</span></div>
-      <p class="lead" style="color:#fff">Es nuestro proyecto final de PAV 4: son 10 jornadas de rodaje para el proyecto más grande que hicimos como casa. Acá vamos marcando cada día.</p>
-      <ol class="jornadas" aria-label="Avance del rodaje: 6 de 10 jornadas filmadas">
-        <li class="ok">1</li><li class="ok">2</li><li class="ok">3</li><li class="ok">4</li><li class="ok">5</li><li class="ok">6</li><li>7</li><li>8</li><li>9</li><li>10</li>
+      <p class="lead" style="color:#fff">Es nuestro proyecto final de PAV 4: son 11 jornadas de rodaje para el proyecto más grande que hicimos como casa. Ya filmamos 10 y acá quedó cada día.</p>
+      <ol class="jornadas" aria-label="Avance del rodaje: 10 de 11 jornadas filmadas">
+        <li class="ok">1</li><li class="ok">2</li><li class="ok">3</li><li class="ok">4</li><li class="ok">5</li><li class="ok">6</li><li class="ok">7</li><li class="ok">8</li><li class="ok">9</li><li class="ok">10</li><li>11</li>
       </ol>
-      <p class="jnote">6 de 10 jornadas filmadas · la próxima fecha está por confirmar</p>
+      <p class="jnote">10 de 11 jornadas filmadas</p>
     </div>
     <aside class="clap">
       <div class="stripe" aria-hidden="true"></div>
-      <p class="big">Próxima</p>
+      <p class="big">Falta una</p>
       <dl class="rows">
-        <div><dt>Cuándo</dt><dd>A confirmar</dd></div>
+        <div><dt>Cuándo</dt><dd>Noviembre y diciembre 2026</dd></div>
         <div><dt>Rodaje</dt><dd>Tesis · Casita Robada</dd></div>
-        <div><dt>Avance</dt><dd>6 de 10 jornadas</dd></div>
+        <div><dt>Avance</dt><dd>10 de 11 jornadas</dd></div>
       </dl>
       <a class="pill white" style="margin-top:18px" href="https://tecito.app/casitarobadaprod" target="_blank" rel="noopener">Ayudanos con un Tecito</a>
     </aside>
@@ -380,39 +434,54 @@ footer .brand{color:var(--white);font-size:16px}footer .brand img{width:28px}
   </div>
   <div class="wrap diario">
     <h3>Diario de rodaje</h3>
+    <p class="cred-fotos">Fotos: Valen Andrino, Fran Bottarini y equipo de Casita Robada.</p>
     <ol class="dias" aria-label="Jornadas de rodaje de la tesis">
         <li class="ok"><span class="dn">01</span><div><div class="dl">Berisso</div><div class="dd">dom 29/11</div></div><span class="st">Filmada</span>
           <div class="fotos">
-            <figure><img src="img/rodaje/j1-auto.jpg" alt="Jornada 1: escena en el auto" loading="lazy"></figure>
+            <figure data-f="29 11 26"><img src="img/rodaje/j1-auto.jpg" alt="Jornada 1: escena en el auto" loading="lazy"></figure>
           </div>
         </li>
         <li class="ok"><span class="dn">02</span><div><div class="dl">San Martín</div><div class="dd">dom 6/12</div></div><span class="st">Filmada</span>
           <div class="fotos">
-            <figure><img src="img/rodaje/j2-camara.jpg" alt="Jornada 2: filmando en la calle con la cámara al hombro" loading="lazy"></figure>
-            <figure><img src="img/rodaje/j2-vecinas.jpg" alt="Jornada 2: escena con las vecinas en la vereda" loading="lazy"></figure>
-            <figure><img src="img/rodaje/j2-almuerzo.jpg" alt="Jornada 2: el almuerzo del equipo" loading="lazy"></figure>
+            <figure data-f="06 12 26"><img src="img/rodaje/j2-camara.jpg" alt="Jornada 2: filmando en la calle con la cámara al hombro" loading="lazy"></figure>
+            <figure data-f="06 12 26"><img src="img/rodaje/j2-vecinas.jpg" alt="Jornada 2: escena con las vecinas en la vereda" loading="lazy"></figure>
+            <figure data-f="06 12 26"><img src="img/rodaje/j2-almuerzo.jpg" alt="Jornada 2: el almuerzo del equipo" loading="lazy"></figure>
           </div>
         </li>
         <li class="ok"><span class="dn">03</span><div><div class="dl">Casa Florida</div><div class="dd">mar 8/12</div></div><span class="st">Filmada</span>
           <div class="fotos">
-            <figure><img src="img/rodaje/j3-camara-actriz.jpg" alt="Jornada 3: la cámara frente a la actriz en el living" loading="lazy"></figure>
-            <figure><img src="img/rodaje/j3-set-sonido.jpg" alt="Jornada 3: el equipo de sonido con el boom" loading="lazy"></figure>
-            <figure><img src="img/rodaje/j3-living.jpg" alt="Jornada 3: el living armado para filmar" loading="lazy"></figure>
+            <figure data-f="08 12 26"><img src="img/rodaje/j3-camara-actriz.jpg" alt="Jornada 3: la cámara frente a la actriz en el living" loading="lazy"></figure>
+            <figure data-f="08 12 26"><img src="img/rodaje/j3-set-sonido.jpg" alt="Jornada 3: el equipo de sonido con el boom" loading="lazy"></figure>
+            <figure data-f="08 12 26"><img src="img/rodaje/j3-living.jpg" alt="Jornada 3: el living armado para filmar" loading="lazy"></figure>
           </div>
         </li>
         <li class="ok"><span class="dn">04</span><div><div class="dl">Casa Florida</div><div class="dd">jue 10/12</div></div><span class="st">Filmada</span>
+          <div class="fotos">
+            <figure data-f="10 12 26"><img src="img/rodaje/j4-handycam.jpg" alt="Jornada 4: Lucía filma con una handycam" loading="lazy"></figure>
+            <figure data-f="10 12 26"><img src="img/rodaje/j4-cuadros.jpg" alt="Jornada 4: luz de atardecer sobre la pared" loading="lazy"></figure>
+            <figure data-f="10 12 26"><img src="img/rodaje/j4-foco.jpg" alt="Jornada 4: el baño de la casa" loading="lazy"></figure>
+          </div>
         </li>
         <li class="ok"><span class="dn">05</span><div><div class="dl">Casa Florida</div><div class="dd">dom 13/12</div></div><span class="st">Filmada</span>
+          <div class="fotos">
+            <figure data-f="13 12 26"><img src="img/rodaje/j5-velas.jpg" alt="Jornada 5: velas en botellas" loading="lazy"></figure>
+            <figure data-f="13 12 26"><img src="img/rodaje/j5-vela.jpg" alt="Jornada 5: una vela encendida" loading="lazy"></figure>
+          </div>
         </li>
         <li class="ok"><span class="dn">06</span><div><div class="dl">Casa Florida</div><div class="dd">lun 14/12</div></div><span class="st">Filmada</span>
+          <div class="fotos">
+            <figure data-f="14 12 26"><img src="img/rodaje/j6-canasto.jpg" alt="Jornada 6: Aurelia con el canasto de la ropa" loading="lazy"></figure>
+            <figure data-f="14 12 26"><img src="img/rodaje/j6-perfil.jpg" alt="Jornada 6: perfil de Aurelia junto a la ventana" loading="lazy"></figure>
+            <figure data-f="14 12 26"><img src="img/rodaje/j6-puerta.jpg" alt="Jornada 6: Aurelia en la puerta de la casa" loading="lazy"></figure>
+          </div>
         </li>
-        <li class=""><span class="dn">07</span><div><div class="dl">Playa La Lucila</div><div class="dd">fecha a confirmar</div></div><span class="st">Por filmar</span>
+        <li class="ok"><span class="dn">07</span><div><div class="dl">Casa Florida</div><div class="dd">mar 15/12</div></div><span class="st">Filmada</span>
+          <div class="fotos"><figure data-f="15 12 26"><img src="img/rodaje/j7-lampara.jpg" alt="Jornada 7: Aurelia a la mesa con luz de atardecer" loading="lazy"></figure><figure data-f="15 12 26"><img src="img/rodaje/j7-sombra.jpg" alt="Jornada 7: una sombra sobre la pared iluminada" loading="lazy"></figure></div>
         </li>
-        <li class=""><span class="dn">08</span><div><div class="dl">Casa Florida</div><div class="dd">fecha a confirmar</div></div><span class="st">Por filmar</span>
-        </li>
-        <li class=""><span class="dn">09</span><div><div class="dl">Casa Florida</div><div class="dd">fecha a confirmar</div></div><span class="st">Por filmar</span>
-        </li>
-        <li class=""><span class="dn">10</span><div><div class="dl">Reserva · prólogo y regrabaciones</div><div class="dd">lun 21/12</div></div><span class="st">Por filmar</span></li>
+        <li class="ok"><span class="dn">08</span><div><div class="dl">Casa Florida</div><div class="dd">vie 18/12</div></div><span class="st">Filmada</span></li>
+        <li class="ok"><span class="dn">09</span><div><div class="dl">Casa Florida</div><div class="dd">sáb 19/12</div></div><span class="st">Filmada</span></li>
+        <li class="ok"><span class="dn">10</span><div><div class="dl">Décima jornada</div><div class="dd">diciembre 2026</div></div><span class="st">Filmada</span></li>
+        <li><span class="dn">11</span><div><div class="dl">La última</div><div class="dd">próximamente</div></div><span class="st">Falta</span></li>
     </ol>
   </div>
 </section>
@@ -449,7 +518,13 @@ footer .brand{color:var(--white);font-size:16px}footer .brand img{width:28px}
   <div class="wrap">
     <span class="kick">marcas</span>
     <h2 class="wide">¿Tenés una marca? <span class="tag">Sumate a la peli</span></h2>
-    <p class="lead" style="color:#fff">Si tenés una marca, un emprendimiento o algo para prestar y querés acompañar el rodaje de nuestra tesis, hay lugar para vos en la casita.</p>
+    <p class="lead" style="color:#fff">Si tenés una marca, un emprendimiento o algo para prestar y querés acompañar nuestra tesis, hay lugar para vos en la casita.</p>
+    <div class="sponsors">
+      <p>Ya se sumaron. <b>Gracias por bancar la casa.</b></p>
+      <a href="https://www.instagram.com/socio.cafe/" target="_blank" rel="noopener"><img src="img/marcas/socio-cafe.png" alt="" loading="lazy"><span>Socio Café</span></a>
+      <a href="https://www.instagram.com/heladostinos/" target="_blank" rel="noopener"><img src="img/marcas/tinos.png" alt="" loading="lazy"><span>Tino's Helados</span></a>
+      <a href="https://www.instagram.com/seguirodando/" target="_blank" rel="noopener"><img src="img/marcas/segui-rodando.png" alt="" loading="lazy"><span>Seguí Rodando</span></a>
+    </div>
     <div class="brands">
       <article class="brand-card"><svg viewBox="0 0 100 100" aria-hidden="true"><polygon fill="#F76B6B" points="50,4 61,38 97,38 68,59 79,94 50,72 21,94 32,59 3,38 39,38"/></svg><h3>Canje</h3><p>Productos o servicios que nos sirvan en el set: catering, vestuario, transporte, lo que se te ocurra.</p></article>
       <article class="brand-card"><svg viewBox="0 0 100 100" aria-hidden="true"><polygon fill="#F76B6B" points="50,4 61,38 97,38 68,59 79,94 50,72 21,94 32,59 3,38 39,38"/></svg><h3>Equipos y locaciones</h3><p>Luces, cámaras, sonido o un lugar para filmar. Todo suma para que la peli se vea como la soñamos.</p></article>
@@ -550,6 +625,50 @@ const INTEGRANTES = [
   ['Michelle', 'Montajista y continuista', 'michelle'],
   ['Delfi', 'Redes y foto fija', 'delfi']
 ];
+// Elenco: [nombre, personaje, foto en img/rodaje o '' si todavía no hay]
+const ELENCO = [
+  ['Cristina Banegas', 'Aurelia', 'j6-perfil'],
+  ['Olivia Nuss', 'Lucía', 'j4-handycam'],
+  ['Sofía Posse', 'Dolores', ''],
+  ['Susy Figueroa', 'Chola', ''],
+  ['Mariana Cameli', 'Graciela', ''],
+  ['Mirta Gómez', 'Petrona', ''],
+  ['Natalia Saavedra', 'Aurelia joven', ''],
+  ['Nancy Micheloni', 'Señora del rezo', ''],
+  ['María Cristina Gamero', 'Señora del rezo', ''],
+  ['Eugenia Manzon', 'Vecina joven', ''],
+  ['Paloma Franco', 'Vecina joven (voz)', ''],
+  ['Susana Arce', 'Vecina creyente', ''],
+  ['Raquel Olmedo', 'Vecina creyente', ''],
+  ['Diego Apugliese', 'Vecino creyente', '']
+];
+// La casa extendida: gente que vino a ayudar. [nombre, qué hizo, '', instagram o '']
+const AMIGOS = [
+  ['Matías Fuentes', 'Ayudante de AD y producción', '', ''],
+  ['Rochi Azzolín', 'Asistente de producción', '', ''],
+  ['Chiara Rosano', 'Ayudante de producción, títulos y créditos', '', ''],
+  ['Julián Arballo', 'Producción', '', ''],
+  ['Juan Firpo', 'Ayudante de producción y pescador', '', ''],
+  ['Federico Arballo', 'Ayudante de producción y pescador', '', ''],
+  ['Valen Andrino', 'Gaffer y fotos', '', 'valen_andrino'],
+  ['Melanie Oberman', 'Eléctrica', '', ''],
+  ['Yamila De La Cruz', 'Eléctrica', '', ''],
+  ['Matías Alfonso', 'Microfonista y eléctrico', '', ''],
+  ['Agustín Suárez', 'Sonido directo', '', ''],
+  ['Fran Bottarini', 'Fotos', '', 'franbottarini'],
+  ['Emilia Gallego', 'Asistente de arte', '', ''],
+  ['Mercedes Antín', 'Asistente de arte', '', ''],
+  ['Paloma Fernández', 'Vestuario', '', ''],
+  ['Tamara Novoa', 'Maquillaje FX', '', ''],
+  ['María Soledad Marciani', 'Musicología y coordinación de intimidad', '', ''],
+  ['Carina Gutterman', 'Coordinación de intimidad en set', '', ''],
+  ['Chucho Flores', 'Arreglo del canto de sirena', '', ''],
+  ['Yazmín Lacrampette', 'Música', '', ''],
+  ['Zahori Lacau', 'Corrección de color', '', ''],
+  ['Maritza Guillén', 'Transporte', '', ''],
+  ['Edgardo Agüero', 'Transporte', '', ''],
+  ['Julián Araña', '', '', '']
+];
 // Cuentas claras: actualizar a mano con los datos de Tecito.
 const TECITO = {
   presupuesto: 20000000,
@@ -565,7 +684,14 @@ const TECITO = {
 /* ======================================== */
 {
   const crew=document.getElementById('crew');
-  crew.innerHTML=INTEGRANTES.map(([n,r,f],i)=>`<div class="member">${f?`<img class="av" src="img/equipo/${f}.jpg" alt="${n}">`:`<img class="av" src="img/logo.png" alt="" style="object-fit:contain;background:var(--light)">`}<div><small>integrante ${String(i+1).padStart(2,'0')} de la casita</small><b>${n}</b><span>${r}</span></div></div>`).join('');
+const pase=(n,q,f,no,i,alt)=>`<article class="pase" style="--i:${i%4}"><div class="cinta" aria-hidden="true"></div><div class="gancho" aria-hidden="true"></div><div class="tarj"><img src="${f}" alt="${alt||n}" loading="lazy">${no?`<i>N.º ${no}</i>`:''}<b>${n}</b><span>${q}</span></div></article>`;
+  crew.innerHTML=INTEGRANTES.map(([n,r,f],i)=>pase(n,r,`img/equipo/cred-${f}.jpg`,String(i+1).padStart(2,'0'),i)).join('');
+  document.getElementById('elenco').innerHTML=ELENCO.filter(e=>e[2]).map(([n,q,f],i)=>pase(n,q,`img/rodaje/${f}.jpg`,'',i+1,n+' en el rodaje')).join('');
+  const lista=(L)=>L.map(([n,q,,ig])=>`<li><b>${n}</b><span>${ig?`${q}${q?' · ':''}<a href="https://www.instagram.com/${ig}/" target="_blank" rel="noopener">@${ig}</a>`:q||''}</span></li>`).join('');
+  document.getElementById('elenco-l').innerHTML=lista(ELENCO.filter(e=>!e[2]));
+  document.getElementById('amigos').innerHTML=lista(AMIGOS);
+  if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('cae');io.unobserve(e.target)}}),{threshold:.15});document.querySelectorAll('.pase').forEach(x=>{x.classList.add('arriba');io.observe(x)})}
+
 
   const fmt=v=>'$'+Math.round(v).toLocaleString('es-AR');
   const pintar=()=>{
